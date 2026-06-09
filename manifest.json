@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Break Reminder",
+  "version": "1.0",
+  "description": "Reminder you to take 5-minute break every 20 minutes",
+  "permissions": ["alarms", "notifications", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

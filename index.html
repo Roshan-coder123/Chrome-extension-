@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Break Reminder</title>
+  <style>
+    body {
+      width: 280px;
+      font-family: Arial, sans-serif;
+      background: #1e1e2e;
+      color: #ffffff;
+      padding: 16px;
+      margin: 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #f0c040;
+      margin-bottom: 4px;
+    }
+
+    p.sub {
+      text-align: center;
+      font-size: 11px;
+      color: #888;
+      margin-bottom: 16px;
+    }
+
+    .status {
+      text-align: center;
+      padding: 8px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      font-weight: bold;
+      background: #2a2a3e;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: red;
+      margin-right: 6px;
+    }
+
+    .dot.on { background: #26de81; }
+
+    .sessions {
+      text-align: center;
+      background: #2a2a3e;
+      border-radius: 8px;
+      padding: 10px;
+      margin-bottom: 14px;
+    }
+
+    .sessions span {
+      font-size: 28px;
+      font-weight: bold;
+      color: #f0c040;
+    }
+
+    .sessions p {
+      font-size: 10px;
+      color: #888;
+      margin: 2px 0 0;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+
+    #toggleBtn {
+      background: #26de81;
+      color: #fff;
+    }
+
+    #toggleBtn.stop {
+      background: #fc5c65;
+    }
+
+    #testBtn {
+      background: transparent;
+      border: 1px solid #444;
+      color: #aaa;
+      font-size: 12px;
+    }
+
+    #testBtn:hover { border-color: #f0c040; color: #f0c040; }
+  </style>
+</head>
+<body>
+
+  <h2>⏰ Break Reminder</h2>
+  <p class="sub">Macondo Hack Club Program</p>
+
+  <div class="status">
+    <span class="dot" id="dot"></span>
+    <span id="statusText">Not Running</span>
+  </div>
+
+  <div class="sessions">
+    <span id="count">0</span>
+    <p>Reminders sent today</p>
+  </div>
+
+  <button id="toggleBtn">▶ Start Reminder</button>
+  <button id="testBtn">🔔 Test Notification</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
